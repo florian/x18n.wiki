@@ -69,7 +69,7 @@ Similiar locales for `en` will be `en-us` and `en-au`.
 
 ## Retrieving translations
 
-You can use the global `t` function to retrieve translations.
+You can use the global `t` function to retrieve translations. We understand that you might use another library with a global `t` method so, there's [t.noConflict](https://github.com/js-coder/x18n/wiki/t.noConflict) to solve this problem.
 
 ```js
 t('language'); // 'Language'
