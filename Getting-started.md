@@ -89,6 +89,8 @@ t('user.messages', {n: 12}); // 'You have 12 messages.'
 
 Numeric interpolation uses `%number` and explicit interpolation `%{key}`. When using numeric interpolation you just add more arguments to the `t` function, when using explicit interpolation you pass in an object.
 
+*X18n also had a second concept of interpolation: [Dynamic data bindings](https://github.com/js-coder/x18n/wiki/Dynamic-data-bindings). These are incredibly useful when you need interpolation and plurals to change dynamically or you always want to interpolate the same values.*
+
 ### Plurals
 
 Let's say you registered this object:
