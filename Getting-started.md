@@ -53,7 +53,7 @@ X18n will look for translations in this order, using only available locales:
 - 'en' and similiar ones
 - other available locales
 
-So, if x18n can't find a translation for the chosen local, it will look for translations of similiar locales, then for translations for the detected locale and so on. If you want to know what translations are missing, read the [dealing with missing translations](https://github.com/js-coder/x18n/wiki/Dealing-with-missing-translations) wiki entry.
+So, if x18n can't find a translation for the chosen local, it will look for translations of similiar locales, then for translations for the detected locale and so on. If you want to know what translations are missing, read the [dealing with missing translations](https://github.com/florian/x18n/wiki/Dealing-with-missing-translations) wiki entry.
 
 ### Similiar locales
 
@@ -69,7 +69,7 @@ Similiar locales for `en` will be `en-us` and `en-au`.
 
 ## Retrieving translations
 
-You can use the global `t` function to retrieve translations. We understand that you might use another library with a global `t` method so, there's [t.noConflict](https://github.com/js-coder/x18n/wiki/t.noConflict) to solve this problem.
+You can use the global `t` function to retrieve translations. We understand that you might use another library with a global `t` method so, there's [t.noConflict](https://github.com/florian/x18n/wiki/t.noConflict) to solve this problem.
 
 ```js
 t('language'); // 'Language'
@@ -89,7 +89,7 @@ t('user.messages', {n: 12}); // 'You have 12 messages.'
 
 Numeric interpolation uses `%number` and explicit interpolation `%{key}`. When using numeric interpolation you just add more arguments to the `t` function, when using explicit interpolation you pass in an object.
 
-*X18n also had a second concept of interpolation: [Dynamic data bindings](https://github.com/js-coder/x18n/wiki/Dynamic-data-bindings). These are incredibly useful when you need interpolation and plurals to change dynamically or you always want to interpolate the same values.*
+*X18n also had a second concept of interpolation: [Dynamic data bindings](https://github.com/florian/x18n/wiki/Dynamic-data-bindings). These are incredibly useful when you need interpolation and plurals to change dynamically or you always want to interpolate the same values.*
 
 ### Plurals
 
@@ -116,9 +116,9 @@ t('user.count').plural(42); // 'There are 42 users online.'
 
 You'll want to update the UI everytime the language changes or new translations are added.
 
-If you use jQuery, you can use the [jQuery adapter](https://github.com/js-coder/jQuery.x18n). All you have to do is to add attributes to your HTML and the adapter will take car of updating the UI for you.
+If you use jQuery, you can use the [jQuery adapter](https://github.com/florian/jQuery.x18n). All you have to do is to add attributes to your HTML and the adapter will take car of updating the UI for you.
 
-You can of course also update the UI yourself or [write your own adapter](https://github.com/js-coder/x18n/wiki/Writing-an-adapter).
+You can of course also update the UI yourself or write your own adapter.
 
 X18n provides an event system that allows you to get notified if the language changes or the dictionary is updated:
 
