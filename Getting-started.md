@@ -135,3 +135,9 @@ x18n.on(['lang:change', 'dict:change'], function () {
 	// Update the UI
 });
 ```
+
+## Events
+
+- `lang:change`: Triggered everytime the local priority list changes, the old and the new list is passed to the subscriber
+- `dict:change`: Triggered everytime you register new translations, the local of the new translations is passed to the subscriber
+- `missing-translation`: dealing with missing translations](https://github.com/florian/x18n/wiki/Dealing-with-missing-translations)
