@@ -89,8 +89,6 @@ t('user.messages', {n: 12}); // 'You have 12 messages.'
 
 Numeric interpolation uses `%number` and explicit interpolation `%{key}`. When using numeric interpolation you just add more arguments to the `t` function, when using explicit interpolation you pass in an object.
 
-*X18n also had a second concept of interpolation: [Dynamic data bindings](https://github.com/florian/x18n/wiki/Dynamic-data-bindings). These are incredibly useful when you need interpolation and plurals to change dynamically or you always want to interpolate the same values.*
-
 ### Plurals
 
 Let's say you registered this object:
@@ -116,7 +114,11 @@ t('user.count').plural(42); // 'There are 42 users online.'
 
 You'll want to update the UI everytime the language changes or new translations are added.
 
-If you use jQuery, you can use the [jQuery adapter](https://github.com/florian/jQuery.x18n). All you have to do is to add attributes to your HTML and the adapter will take car of updating the UI for you.
+Currently there are helper libraries available for:
+
+- [React](https://github.com/marco-a/react-x18n) (*recommended*)
+- [Handlebars](https://github.com/SBoudrias/handlebars-x18n)
+- [jQuery](https://github.com/florian/jQuery.x18n/)
 
 You can of course also update the UI yourself or write your own adapter.
 
