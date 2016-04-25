@@ -2,7 +2,7 @@
 
 ## Usage
 
-We recommend that you install x18n using NPM (`npm install x18n`), but the library is also available on Bower and there's a single file build ([lib/x18n_build.js](https://raw.githubusercontent.com/florian/x18n/v2/lib/x18n_build.js)) for anyone else that uses AMD or wants a global `x18n` variable.
+We recommend that you install x18n using NPM (`npm install x18n`), but there's a single file build ([lib/x18n_build.js](https://raw.githubusercontent.com/florian/x18n/master/lib/x18n_build.js)) for anyone else that uses AMD or wants a global `x18n` variable.
 
 Since you'll be using `x18n.t` a lot we recommend just setting a variable `let t = x18n.t` for easy access. If you're using ES6 you can also require it at the same time as x18n.
 
