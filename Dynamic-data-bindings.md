@@ -1,4 +1,11 @@
-# Dynamic data bindings
+# **This is obsolete**
+
+**Dynamic data bindings were removed in x18n v2.0.0. They probably should never been part of x18n as it doesn't really fit into the library. This documentation is only here for people that still use x18n v1.**
+
+
+- - -
+
+## Dynamic data bindings
 
 There are two use cases for dynamic data bindings:
 
